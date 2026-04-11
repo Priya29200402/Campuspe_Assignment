@@ -1,0 +1,41 @@
+1. List all files (including hidden) in long format with human-readable sizes
+   Command: ls -lah
+   Explanation: Shows all files (including hidden) with details like size, permissions, and date.
+
+2. Find all .txt files in your home directory and subdirectories
+   Command: find ~ -name "*.txt"
+   Explanation: Searches for all .txt files inside the home directory and its subfolders.
+
+3. Display the last 20 lines of scan_results.txt
+   Command: tail -20 scan_results.txt
+   Explanation: Displays the last 20 lines of the file.
+
+4. Count how many lines contain the word "OPEN" in scan_results.txt
+   Command: grep -c "OPEN" scan_results.txt
+   Explanation: Counts the number of lines that contain the word "OPEN".
+
+5. Create a directory structure: security/tools/scanners
+   Command: mkdir -p security/tools/scanners
+   Explanation: Creates multiple directories (folders inside folders) in one step.
+
+6. Change permissions of exploit.sh to make it executable by everyone
+   Command: chmod +x exploit.sh
+   Explanation: Gives permission to execute (run) the file.
+
+7. Display current user, hostname, and current directory path
+   Command: whoami
+   hostname
+   pwd
+   Explanation: Shows current user, system name, and current directory path.
+
+8. Find all files modified in the last 7 days
+   Command: find . -mtime -7
+   Explanation: Finds files that were modified within the last 7 days.
+
+9. Search for the word "password" in all files in current directory
+   Command: grep -r "password" .
+   Explanation: Searches for the word "password" in all files in the current directory.
+
+10. Display system information (kernel version, OS, architecture)
+    Command: uname -a
+    Explanation: Displays complete system information like kernel version and architecture.
